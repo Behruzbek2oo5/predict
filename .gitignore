@@ -1,15 +1,3 @@
-# Student-level grade data and generated predictions
-Data/baholar.csv
-baho_sayti/baholar.csv
-pred/bashoratlar.csv
-
-# Trained model artifacts
-Model/model.joblib
-baho_sayti/model.joblib
-
-# Notebook outputs contain identifiable student records
-Notebook/baho_bashorati.ipynb
-
 # Local Python and editor files
 .venv/
 __pycache__/
